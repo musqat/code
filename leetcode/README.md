@@ -36,6 +36,7 @@
 | [0908-smallest-range-i](https://github.com/musqat/code/tree/main/leetcode/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/musqat/code/tree/main/leetcode/0922-sort-array-by-parity-ii) |
 | [1732-find-the-highest-altitude](https://github.com/musqat/code/tree/main/leetcode/1732-find-the-highest-altitude) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/musqat/code/tree/main/leetcode/3898-find-the-degree-of-each-vertex) |
 ## Backtracking
@@ -238,6 +239,7 @@
 | [1401-circle-and-rectangle-overlapping](https://github.com/musqat/code/tree/main/leetcode/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/musqat/code/tree/main/leetcode/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1927-sum-game](https://github.com/musqat/code/tree/main/leetcode/1927-sum-game) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
 ## Matrix
 |  |
