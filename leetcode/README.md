@@ -135,6 +135,7 @@
 | [0257-binary-tree-paths](https://github.com/musqat/code/tree/main/leetcode/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/musqat/code/tree/main/leetcode/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/musqat/code/tree/main/leetcode/0463-island-perimeter) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/musqat/code/tree/main/leetcode/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/musqat/code/tree/main/leetcode/0617-merge-two-binary-trees) |
 ## Design
 |  |
@@ -309,6 +310,7 @@
 | [0225-implement-stack-using-queues](https://github.com/musqat/code/tree/main/leetcode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/musqat/code/tree/main/leetcode/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/musqat/code/tree/main/leetcode/0496-next-greater-element-i) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/musqat/code/tree/main/leetcode/0590-n-ary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/musqat/code/tree/main/leetcode/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/musqat/code/tree/main/leetcode/0682-baseball-game) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/musqat/code/tree/main/leetcode/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -362,6 +364,7 @@
 | [0226-invert-binary-tree](https://github.com/musqat/code/tree/main/leetcode/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/musqat/code/tree/main/leetcode/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/musqat/code/tree/main/leetcode/0404-sum-of-left-leaves) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/musqat/code/tree/main/leetcode/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/musqat/code/tree/main/leetcode/0617-merge-two-binary-trees) |
 ## Trie
 |  |
