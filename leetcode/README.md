@@ -36,6 +36,7 @@
 | [0908-smallest-range-i](https://github.com/musqat/code/tree/main/leetcode/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/musqat/code/tree/main/leetcode/0922-sort-array-by-parity-ii) |
 | [1732-find-the-highest-altitude](https://github.com/musqat/code/tree/main/leetcode/1732-find-the-highest-altitude) |
+| [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/musqat/code/tree/main/leetcode/3898-find-the-degree-of-each-vertex) |
@@ -107,6 +108,7 @@
 | [0404-sum-of-left-leaves](https://github.com/musqat/code/tree/main/leetcode/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/musqat/code/tree/main/leetcode/0463-island-perimeter) |
 | [0617-merge-two-binary-trees](https://github.com/musqat/code/tree/main/leetcode/0617-merge-two-binary-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 ## Combinatorics
 |  |
 | ------- |
@@ -138,6 +140,7 @@
 | [0463-island-perimeter](https://github.com/musqat/code/tree/main/leetcode/0463-island-perimeter) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/musqat/code/tree/main/leetcode/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/musqat/code/tree/main/leetcode/0617-merge-two-binary-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 ## Design
 |  |
 | ------- |
@@ -245,6 +248,7 @@
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/musqat/code/tree/main/leetcode/0463-island-perimeter) |
+| [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/musqat/code/tree/main/leetcode/3898-find-the-degree-of-each-vertex) |
 ## Memoization
 |  |
