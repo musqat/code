@@ -349,6 +349,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/musqat/code/tree/main/leetcode/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/musqat/code/tree/main/leetcode/1927-sum-game) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/musqat/code/tree/main/leetcode/3090-maximum-length-substring-with-two-occurrences) |
+| [3110-score-of-a-string](https://github.com/musqat/code/tree/main/leetcode/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/musqat/code/tree/main/leetcode/3498-reverse-degree-of-a-string) |
 ## String Matching
 |  |
