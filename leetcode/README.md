@@ -35,6 +35,7 @@
 | [0905-sort-array-by-parity](https://github.com/musqat/code/tree/main/leetcode/0905-sort-array-by-parity) |
 | [0908-smallest-range-i](https://github.com/musqat/code/tree/main/leetcode/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/musqat/code/tree/main/leetcode/0922-sort-array-by-parity-ii) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
 | [1732-find-the-highest-altitude](https://github.com/musqat/code/tree/main/leetcode/1732-find-the-highest-altitude) |
 | [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -240,6 +241,7 @@
 | [0492-construct-the-rectangle](https://github.com/musqat/code/tree/main/leetcode/0492-construct-the-rectangle) |
 | [0836-rectangle-overlap](https://github.com/musqat/code/tree/main/leetcode/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/musqat/code/tree/main/leetcode/0908-smallest-range-i) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/musqat/code/tree/main/leetcode/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/musqat/code/tree/main/leetcode/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1927-sum-game](https://github.com/musqat/code/tree/main/leetcode/1927-sum-game) |
@@ -291,6 +293,7 @@
 | [0412-fizz-buzz](https://github.com/musqat/code/tree/main/leetcode/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/musqat/code/tree/main/leetcode/0415-add-strings) |
 | [0682-baseball-game](https://github.com/musqat/code/tree/main/leetcode/0682-baseball-game) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
 | [3498-reverse-degree-of-a-string](https://github.com/musqat/code/tree/main/leetcode/3498-reverse-degree-of-a-string) |
 ## Sliding Window
 |  |
