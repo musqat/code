@@ -37,6 +37,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/musqat/code/tree/main/leetcode/0922-sort-array-by-parity-ii) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
 | [1732-find-the-highest-altitude](https://github.com/musqat/code/tree/main/leetcode/1732-find-the-highest-altitude) |
+| [1920-build-array-from-permutation](https://github.com/musqat/code/tree/main/leetcode/1920-build-array-from-permutation) |
 | [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
@@ -294,6 +295,7 @@
 | [0415-add-strings](https://github.com/musqat/code/tree/main/leetcode/0415-add-strings) |
 | [0682-baseball-game](https://github.com/musqat/code/tree/main/leetcode/0682-baseball-game) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
+| [1920-build-array-from-permutation](https://github.com/musqat/code/tree/main/leetcode/1920-build-array-from-permutation) |
 | [3498-reverse-degree-of-a-string](https://github.com/musqat/code/tree/main/leetcode/3498-reverse-degree-of-a-string) |
 ## Sliding Window
 |  |
