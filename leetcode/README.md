@@ -41,6 +41,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/musqat/code/tree/main/leetcode/1992-find-all-groups-of-farmland) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/musqat/code/tree/main/leetcode/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
+| [3668-restore-finishing-order](https://github.com/musqat/code/tree/main/leetcode/3668-restore-finishing-order) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/musqat/code/tree/main/leetcode/3898-find-the-degree-of-each-vertex) |
 ## Backtracking
 |  |
@@ -209,6 +210,7 @@
 | [0645-set-mismatch](https://github.com/musqat/code/tree/main/leetcode/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/musqat/code/tree/main/leetcode/0771-jewels-and-stones) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/musqat/code/tree/main/leetcode/3090-maximum-length-substring-with-two-occurrences) |
+| [3668-restore-finishing-order](https://github.com/musqat/code/tree/main/leetcode/3668-restore-finishing-order) |
 ## Linked List
 |  |
 | ------- |
