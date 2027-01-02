@@ -43,6 +43,7 @@
 | [3513-number-of-unique-xor-triplets-i](https://github.com/musqat/code/tree/main/leetcode/3513-number-of-unique-xor-triplets-i) |
 | [3668-restore-finishing-order](https://github.com/musqat/code/tree/main/leetcode/3668-restore-finishing-order) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/musqat/code/tree/main/leetcode/3898-find-the-degree-of-each-vertex) |
+| [3925-concatenate-array-with-reverse](https://github.com/musqat/code/tree/main/leetcode/3925-concatenate-array-with-reverse) |
 ## Backtracking
 |  |
 | ------- |
@@ -304,6 +305,7 @@
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/musqat/code/tree/main/leetcode/1252-cells-with-odd-values-in-a-matrix) |
 | [1920-build-array-from-permutation](https://github.com/musqat/code/tree/main/leetcode/1920-build-array-from-permutation) |
 | [3498-reverse-degree-of-a-string](https://github.com/musqat/code/tree/main/leetcode/3498-reverse-degree-of-a-string) |
+| [3925-concatenate-array-with-reverse](https://github.com/musqat/code/tree/main/leetcode/3925-concatenate-array-with-reverse) |
 ## Sliding Window
 |  |
 | ------- |
